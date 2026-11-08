@@ -1,172 +1,169 @@
 # 亞菲利歐 / Aphelios
 
 **模式**: ARAM: 大亂鬥  
-**強度**: B 階 (排名 #66)  
-**更新時間**: 2026-11-04T05:40:18.077Z
+**強度**: A 階 (排名 #69)  
+**更新時間**: 2026-11-08T07:37:04.581Z
 
 ## 推薦增強 / Recommended Augments
 
 | 評級 | 增強 (中) | Augment (EN) | 分數 | 選用率 |
 |------|-----------|--------------|------|--------|
-| S | 拔劍吧 | Draw Your Sword | 109.0 | 1.0% |
-| S | 命定武器 | Weapon of Destiny | 95.9 | 1.2% |
-| S | 巨人殺手 | Giant Slayer | 92.1 | 1.8% |
-| S | 屹立不退 | Still Here | 92.0 | 3.8% |
-| S | 蠻力重擊 | Blunt Force | 91.3 | 2.6% |
-| S | 靈魂虹吸 | Soul Siphon | 89.6 | 5.7% |
-| S | 輕舞飛揚 | Tap Dancer | 88.4 | 2.1% |
-| S | 升級無盡之刃 | Upgrade Infinity Edge | 87.2 | 5.8% |
-| S | 頂狙武器 | Scopiest Weapons | 87.0 | 3.1% |
-| S | 手腳麻利 | Deft | 86.5 | 3.0% |
-| S | 狂暴一擊 | Big Shot | 86.0 | 3.0% |
+| S | 拔劍吧 | Draw Your Sword | 106.8 | 0.9% |
+| S | 命定武器 | Weapon of Destiny | 93.3 | 1.7% |
+| S | 屹立不退 | Still Here | 91.6 | 3.8% |
+| S | 巨人殺手 | Giant Slayer | 91.5 | 1.8% |
+| S | 蠻力重擊 | Blunt Force | 90.6 | 2.7% |
+| S | 靈魂虹吸 | Soul Siphon | 89.1 | 5.6% |
+| S | 輕舞飛揚 | Tap Dancer | 88.6 | 2.0% |
+| S | 升級無盡之刃 | Upgrade Infinity Edge | 87.2 | 5.7% |
+| S | 頂狙武器 | Scopiest Weapons | 86.7 | 3.1% |
+| S | 手腳麻利 | Deft | 86.7 | 3.0% |
+| S | 超狙武器 | Scopier Weapons | 86.2 | 5.3% |
+| S | 雙刀流 | Dual Wield | 86.0 | 3.4% |
 | S | 升級收藏家 | Upgrade Collector | 86.0 | 2.4% |
-| S | 超狙武器 | Scopier Weapons | 85.8 | 5.3% |
-| S | 雙刀流 | Dual Wield | 85.8 | 3.5% |
-| S | 質變：稜鏡 | Transmute: Prismatic | 85.8 | 2.2% |
-| S | 暴擊節奏 | Critical Rhythm | 85.3 | 4.0% |
-| S | 重金屬 | HEAVY | 84.7 | 2.3% |
-| S | 強化！ | Empower! | 83.8 | 3.0% |
-| S | 見縫插針 | Vulnerability | 83.8 | 2.4% |
-| S | 射程強化改造 | Scoped Weapons | 83.5 | 2.2% |
-| S | 狂躁！ | Get Excited! | 83.3 | 2.1% |
-| A | 逃跑計畫 | Escape Plan | 96.6 | 0.7% |
-| A | 瘋狂科學家 | Mad Scientist | 94.5 | 0.4% |
-| A | 沉重王冠 | Heavy Is The Crown | 92.7 | 0.4% |
-| A | 斗內 | Donation | 91.0 | 0.6% |
-| A | 轉換惡作劇 | escAPADe | 90.4 | 0.7% |
+| S | 狂暴一擊 | Big Shot | 85.8 | 2.9% |
+| S | 重金屬 | HEAVY | 85.7 | 2.1% |
+| S | 暴擊節奏 | Critical Rhythm | 85.5 | 3.9% |
+| S | 質變：稜鏡 | Transmute: Prismatic | 85.2 | 2.2% |
+| S | 強化！ | Empower! | 84.7 | 2.9% |
+| S | 狂躁！ | Get Excited! | 84.0 | 2.0% |
+| S | 射程強化改造 | Scoped Weapons | 83.6 | 2.2% |
+| S | 見縫插針 | Vulnerability | 83.3 | 2.4% |
+| A | 逃跑計畫 | Escape Plan | 95.4 | 0.7% |
+| A | 瘋狂科學家 | Mad Scientist | 93.0 | 0.4% |
+| A | 沉重王冠 | Heavy Is The Crown | 92.5 | 0.4% |
+| A | 轉換惡作劇 | escAPADe | 91.0 | 0.7% |
 | A | 溫泉加速 | Homeguard | 90.1 | 0.8% |
-| A | 阿福英雄 | Urf's Champion | 89.6 | 0.4% |
-| A | 毫髮無傷 | Tank It Or Leave It | 89.3 | 1.1% |
-| A | 究極九頭蛇 | Ultra Hydra | 89.1 | 0.6% |
-| A | 腿部訓練日 | Leg Day | 88.7 | 0.8% |
-| A | 能力值堆起來！ | Stats on Stats! | 88.6 | 0.4% |
+| A | 阿福英雄 | Urf's Champion | 89.8 | 0.4% |
+| A | 斗內 | Donation | 89.8 | 0.6% |
+| A | 能力值堆起來！ | Stats on Stats! | 89.4 | 0.4% |
+| A | 毫髮無傷 | Tank It Or Leave It | 89.1 | 1.2% |
+| A | 腿部訓練日 | Leg Day | 89.1 | 0.8% |
+| A | 自始至終 | From Beginning To End | 88.5 | 0.4% |
 | A | 狂戰士 | Zealot | 88.2 | 1.2% |
-| A | 亮起來！ | Light 'Em Up! | 87.7 | 0.9% |
-| A | 閃光俠 | Flashy | 87.7 | 0.5% |
-| A | 守護面紗 | Veil of Warding | 87.3 | 0.3% |
-| A | 自始至終 | From Beginning To End | 86.5 | 0.4% |
-| A | 暗夜潛行 | Nightstalking | 86.2 | 0.4% |
-| A | 雙響炮 | Twin Fire | 86.0 | 0.3% |
-| A | 侵蝕裝甲 | Erosion | 85.7 | 0.4% |
-| A | 活力流轉 | Flow of Spirit | 85.7 | 0.8% |
-| A | 痛恨一擊 | It's Critical | 85.7 | 1.4% |
-| A | 質變：大混亂 | Transmute: Chaos | 85.7 | 0.6% |
-| A | 全面擊潰 | Take'em Down Down Down | 84.7 | 1.1% |
-| A | 煽風點火 | Firebrand | 84.7 | 1.1% |
-| A | 轟鳴低音 | The Boom and the Bass | 84.5 | 0.9% |
+| A | 究極九頭蛇 | Ultra Hydra | 87.7 | 0.5% |
+| A | 守護面紗 | Veil of Warding | 87.2 | 0.3% |
+| A | 質變：大混亂 | Transmute: Chaos | 86.2 | 0.6% |
+| A | 閃光俠 | Flashy | 86.0 | 0.5% |
+| A | 暗夜潛行 | Nightstalking | 86.0 | 0.4% |
+| A | 亮起來！ | Light 'Em Up! | 85.9 | 0.9% |
+| A | 痛恨一擊 | It's Critical | 85.2 | 1.3% |
+| A | 轟鳴低音 | The Boom and the Bass | 84.8 | 0.9% |
+| A | 活力流轉 | Flow of Spirit | 84.7 | 0.9% |
 | A | 質變：金級 | Transmute: Gold | 84.3 | 0.8% |
-| A | 穿針引線 | Thread the Needle | 82.8 | 1.2% |
-| A | 縮小引擎 | Shrink Engine | 81.8 | 0.7% |
-| A | 雙重命中 | Double Tap | 81.4 | 1.9% |
-| A | 戰爭交響曲 | Symphony of War | 81.4 | 1.4% |
-| A | 縮小光線 | Shrink Ray | 81.3 | 0.9% |
-| A | 颱風 | Typhoon | 81.1 | 1.5% |
-| A | 蜜蜂來襲！！！ | BEES!!! | 80.8 | 1.0% |
-| B | 小丑學院 | Clown College | 94.4 | 0.2% |
-| B | 基本功夫 | Back To Basics | 93.6 | 0.2% |
-| B | 全能之魂 | Omni Soul | 90.4 | 0.2% |
-| B | 最終型態 | Final Form | 85.0 | 0.3% |
-| B | 強化攻擊 | Juiced | 84.7 | 0.3% |
-| B | 大絕循環 | Ultimate Recursion | 84.3 | 0.3% |
-| B | 搗蛋鬼 | Poltergeist | 82.8 | 0.3% |
-| B | 海克斯科技龍魂 | Hextech Soul | 82.3 | 0.3% |
-| B | 追求力量 | Pursuit of Power | 81.8 | 0.5% |
-| B | 鞭擊金屬 | THRASH | 81.1 | 0.5% |
-| B | 讓專業的來 | Hands off the Talent | 80.6 | 0.6% |
-| B | 潘朵拉的寶盒 | Pandora's Box | 79.9 | 0.3% |
-| B | 殺戮時間 | It's Killing Time | 79.0 | 0.3% |
-| B | 寶石手套 | Jeweled Gauntlet | 78.7 | 0.7% |
-| B | 三度傷害 | Third Times the Harm | 78.3 | 0.4% |
-| B | 土司和奶油 | Bread And Butter | 78.1 | 0.3% |
-| B | 終極革新 | Ultimate Revolution | 76.8 | 0.3% |
-| B | 祕術拳擊 | Mystic Punch | 72.8 | 0.3% |
-| C | 死亡之舞 | Totentanz | 90.2 | 0.2% |
-| C | 別眨眼 | Don't Blink | 89.5 | 0.2% |
-| C | 大鬧一場 | Get Jinxed | 84.5 | 0.2% |
-| C | 力量金屬 | POWER | 81.6 | 0.2% |
-| C | 魔法導彈 | Magic Missile | 79.7 | 0.2% |
-| C | 煉獄惡靈 | Infernal Soul | 78.9 | 0.2% |
-| C | 疾速追擊 | Pursuit of Haste | 72.1 | 0.3% |
-| D | 巴龍之爪 | Hand of Baron | 97.6 | 0.1% |
-| D | 暴擊沖天炮 | Critical Missile | 96.0 | 0.1% |
-| D | 能力值堆堆堆起來！ | Stats on Stats on Stats! | 90.1 | 0.1% |
-| D | 收頭好手 | Kill Secured | 87.1 | 0.1% |
-| D | 裂地龍魂 | Mountain Soul | 86.8 | 0.1% |
-| D | 能力值！ | Stats! | 86.4 | 0.1% |
-| D | 無敵大絕 | Ultimate Unstoppable | 84.3 | 0.1% |
-| D | 棒棒回力鏢 | Ok Boomerang | 83.8 | 0.1% |
-| D | 溺者贈禮 | Gift of the Drowned | 83.5 | 0.1% |
-| D | 黃金撕裂 | Goldrend | 83.1 | 0.1% |
-| D | 海洋之魂 | Ocean Soul | 82.7 | 0.1% |
-| D | 吃過路兵 | En Passant | 82.1 | 0.1% |
-| D | 劍舞之心 | Blade Waltz | 81.8 | 0.1% |
-| D | 奧術公理 | Arcane Axiom | 81.5 | 0.1% |
-| D | 無法掌握 | Can't Touch This | 80.4 | 0.1% |
-| D | 循環利用 | Recursion | 80.0 | 0.1% |
-| D | 火狐 | FireFox | 79.5 | 0.1% |
-| D | 超遠射擊 | From Downtown | 78.3 | 0.1% |
-| D | 巨無霸雪球 | Biggest Snowball Ever | 77.0 | 0.1% |
-| D | 銅管爆破 | Brass Blast | 76.7 | 0.1% |
-| D | 大絕覺醒 | Ultimate Awakening | 76.3 | 0.1% |
-| D | 腳程加速 | With Haste | 76.2 | 0.1% |
-| D | 老練狙擊手 | Skilled Sniper | 76.1 | 0.1% |
-| D | 昇華儀式 | Rite of Ascension | 75.9 | 0.1% |
-| D | 玻璃大砲 | Glass Cannon | 75.5 | 0.2% |
-| D | 把我耍得團團轉 | Spin Me Right Round | 75.4 | 0.1% |
-| D | 觸發地獄火狂襲 | Triggered Inferno | 73.7 | 0.1% |
-| D | 無限循環 | Infinite Recursion | 73.7 | 0.1% |
-| D | 封我為王 | King Me | 61.5 | 0.1% |
+| A | 全面擊潰 | Take'em Down Down Down | 83.5 | 1.1% |
+| A | 穿針引線 | Thread the Needle | 83.3 | 1.2% |
+| A | 戰爭交響曲 | Symphony of War | 82.6 | 1.4% |
+| A | 縮小引擎 | Shrink Engine | 82.3 | 0.7% |
+| A | 煽風點火 | Firebrand | 82.1 | 1.1% |
+| A | 雙重命中 | Double Tap | 81.8 | 1.8% |
+| A | 縮小光線 | Shrink Ray | 81.4 | 0.9% |
+| A | 蜜蜂來襲！！！ | BEES!!! | 80.8 | 0.8% |
+| A | 颱風 | Typhoon | 80.2 | 1.6% |
+| B | 小丑學院 | Clown College | 93.3 | 0.2% |
+| B | 全能之魂 | Omni Soul | 89.2 | 0.2% |
+| B | 別眨眼 | Don't Blink | 87.7 | 0.2% |
+| B | 雙響炮 | Twin Fire | 84.3 | 0.3% |
+| B | 強化攻擊 | Juiced | 84.2 | 0.3% |
+| B | 末日金屬 | DOOM | 83.8 | 0.4% |
+| B | 搗蛋鬼 | Poltergeist | 83.6 | 0.3% |
+| B | 最終型態 | Final Form | 83.5 | 0.3% |
+| B | 侵蝕裝甲 | Erosion | 83.3 | 0.4% |
+| B | 追求力量 | Pursuit of Power | 82.5 | 0.5% |
+| B | 海克斯科技龍魂 | Hextech Soul | 82.4 | 0.3% |
+| B | 大絕循環 | Ultimate Recursion | 82.0 | 0.3% |
+| B | 讓專業的來 | Hands off the Talent | 80.7 | 0.6% |
+| B | 土司和奶油 | Bread And Butter | 80.2 | 0.3% |
+| B | 殺戮時間 | It's Killing Time | 79.8 | 0.3% |
+| B | 鞭擊金屬 | THRASH | 79.5 | 0.3% |
+| B | 寶石手套 | Jeweled Gauntlet | 78.4 | 0.7% |
+| B | 潘朵拉的寶盒 | Pandora's Box | 78.0 | 0.3% |
+| B | 三度傷害 | Third Times the Harm | 77.0 | 0.5% |
+| B | 終極革新 | Ultimate Revolution | 75.8 | 0.3% |
+| B | 崛起 | RISE | 75.5 | 0.4% |
+| B | 祕術拳擊 | Mystic Punch | 74.1 | 0.3% |
+| B | 疾速追擊 | Pursuit of Haste | 73.4 | 0.3% |
+| C | 基本功夫 | Back To Basics | 94.0 | 0.2% |
+| C | 死亡之舞 | Totentanz | 92.0 | 0.2% |
+| C | 煉獄惡靈 | Infernal Soul | 82.8 | 0.2% |
+| C | 大鬧一場 | Get Jinxed | 80.6 | 0.2% |
+| C | 魔法導彈 | Magic Missile | 77.2 | 0.2% |
+| D | 巴龍之爪 | Hand of Baron | 96.8 | 0.1% |
+| D | 能力值堆堆堆起來！ | Stats on Stats on Stats! | 93.5 | 0.1% |
+| D | 收頭好手 | Kill Secured | 88.1 | 0.1% |
+| D | 裂地龍魂 | Mountain Soul | 87.8 | 0.1% |
+| D | 黃金撕裂 | Goldrend | 87.4 | 0.1% |
+| D | 溺者贈禮 | Gift of the Drowned | 83.7 | 0.1% |
+| D | 棒棒回力鏢 | Ok Boomerang | 83.6 | 0.1% |
+| D | 吃過路兵 | En Passant | 83.5 | 0.1% |
+| D | 能力值！ | Stats! | 83.1 | 0.1% |
+| D | 力量金屬 | POWER | 82.4 | 0.1% |
+| D | 無法掌握 | Can't Touch This | 82.0 | 0.1% |
+| D | 無敵大絕 | Ultimate Unstoppable | 81.3 | 0.1% |
+| D | 火狐 | FireFox | 80.5 | 0.1% |
+| D | 循環利用 | Recursion | 80.2 | 0.1% |
+| D | 昇華儀式 | Rite of Ascension | 79.4 | 0.1% |
+| D | 把我耍得團團轉 | Spin Me Right Round | 79.0 | 0.1% |
+| D | 海洋之魂 | Ocean Soul | 78.8 | 0.1% |
+| D | 劍舞之心 | Blade Waltz | 78.8 | 0.1% |
+| D | 奧術公理 | Arcane Axiom | 78.5 | 0.1% |
+| D | 巨無霸雪球 | Biggest Snowball Ever | 78.4 | 0.1% |
+| D | 超遠射擊 | From Downtown | 77.8 | 0.1% |
+| D | 觸發地獄火狂襲 | Triggered Inferno | 76.2 | 0.1% |
+| D | 大絕覺醒 | Ultimate Awakening | 75.9 | 0.1% |
+| D | 腳程加速 | With Haste | 73.9 | 0.1% |
+| D | 無限循環 | Infinite Recursion | 72.5 | 0.1% |
+| D | 銅管爆破 | Brass Blast | 72.0 | 0.1% |
+| D | 玻璃大砲 | Glass Cannon | 71.7 | 0.2% |
+| D | 老練狙擊手 | Skilled Sniper | 70.6 | 0.1% |
+| D | 封我為王 | King Me | 61.8 | 0.1% |
+| E | 天界之身 | Celestial Body | 170.0 | 0.0% |
+| E | 灼熱黎明 | Searing Dawn | 170.0 | 0.0% |
+| E | 妖精魔法 | Fey Magic | 170.0 | 0.0% |
+| E | 術士果汁盒 | Warlock Juicebox | 170.0 | 0.0% |
 | E | 黎明使者之決意 | Dawnbringer's Resolve | 170.0 | 0.0% |
 | E | 自爆炸彈客 | Dive Bomber | 170.0 | 0.0% |
-| E | 妖精魔法 | Fey Magic | 170.0 | 0.0% |
-| E | 雪球輪盤 | Snowball Roulette | 170.0 | 0.0% |
-| E | 術士果汁盒 | Warlock Juicebox | 170.0 | 0.0% |
-| E | 巨像之勇氣 | Courage of the Colossus | 170.0 | 0.0% |
-| E | 巨人 | Goliath | 170.0 | 0.0% |
-| E | 終城快車 | Final City Transit | 170.0 | 0.0% |
-| E | 空降水豚 | Droppybara | 170.0 | 0.0% |
+| E | 不可通行 | Impassable | 170.0 | 0.0% |
+| E | 心鋼起來 | Steel Your Heart | 170.0 | 0.0% |
 | E | 奏鳴曲 | Sonata | 170.0 | 0.0% |
-| E | 雪爆 | Snowblast | 170.0 | 0.0% |
-| E | 拍拍鼓勵 | Pat On The Back | 139.1 | 0.0% |
-| E | 聖光顯靈 | Divine Intervention | 127.5 | 0.0% |
-| E | 天界之身 | Celestial Body | 113.3 | 0.0% |
-| E | 灼熱黎明 | Searing Dawn | 113.3 | 0.0% |
-| E | 大師鑄造 | Forged By The Master | 107.4 | 0.0% |
-| E | 升級狂怒九頭蛇 | Upgrade Ravenous Hydra | 102.0 | 0.0% |
-| E | 坦克引擎 | Tank Engine | 102.0 | 0.0% |
-| E | 飲血 | Goredrink | 96.3 | 0.0% |
-| E | undefined | Vampirism | 96.0 | 0.0% |
-| E | 旋風鎚 | Fan The Hammer | 93.5 | 0.0% |
-| E | 末日金屬 | DOOM | 85.6 | 0.0% |
-| E | 暴擊治療 | Critical Healing | 85.0 | 0.0% |
-| E | 鯊魚風暴 | Shark Tempest | 85.0 | 0.0% |
+| E | 大法師 | Archmage | 170.0 | 0.0% |
+| E | 高能量場域 | Surge Field | 170.0 | 0.0% |
+| E | 暴擊治療 | Critical Healing | 113.3 | 0.0% |
+| E | 拍拍鼓勵 | Pat On The Back | 106.3 | 0.0% |
+| E | 飲血 | Goredrink | 104.1 | 0.0% |
+| E | 靈魂淨化 | Spiritual Purification | 102.0 | 0.0% |
+| E | 旋風鎚 | Fan The Hammer | 94.7 | 0.0% |
+| E | 過度延伸 | Overextender | 90.4 | 0.0% |
+| E | 暴擊沖天炮 | Critical Missile | 89.9 | 0.0% |
+| E | 救贖 | Salvation | 89.7 | 0.0% |
+| E | 大師鑄造 | Forged By The Master | 88.2 | 0.0% |
+| E | 牙仙 | Tooth Fairy | 87.7 | 0.0% |
+| E | 升級狂怒九頭蛇 | Upgrade Ravenous Hydra | 85.0 | 0.0% |
+| E | 巨像之勇氣 | Courage of the Colossus | 85.0 | 0.0% |
 | E | 雪地踱步 | Ice Cold | 85.0 | 0.0% |
-| E | undefined | Perseverance | 85.0 | 0.0% |
+| E | 聖光顯靈 | Divine Intervention | 85.0 | 0.0% |
 | E | 溢流 | Overflow | 85.0 | 0.0% |
-| E | 崛起 | RISE | 85.0 | 0.0% |
-| E | 靈魂淨化 | Spiritual Purification | 82.7 | 0.0% |
-| E | 神聖雪球 | Holy Snowball | 82.2 | 0.1% |
-| E | 彈珠台 | Pinball | 80.8 | 0.0% |
-| E | 頂尖發明家 | Apex Inventor | 80.2 | 0.0% |
-| E | 牙仙 | Tooth Fairy | 78.5 | 0.0% |
-| E | 降雪之日 | Snowday | 77.7 | 0.0% |
-| E | 陰魂不散 | Hellbent | 76.5 | 0.0% |
-| E | 升級閃耀劍 | Upgrade Sheen | 75.9 | 0.0% |
-| E | 重型打手 | Heavy Hitter | 56.7 | 0.0% |
-| E | 純粹 - 法師 | Purist - Caster | 51.0 | 0.0% |
+| E | 雪球輪盤 | Snowball Roulette | 85.0 | 0.0% |
+| E | 坦克引擎 | Tank Engine | 85.0 | 0.0% |
+| E | 升級閃耀劍 | Upgrade Sheen | 79.6 | 0.1% |
+| E | 降雪之日 | Snowday | 78.2 | 0.0% |
+| E | 神聖雪球 | Holy Snowball | 78.1 | 0.1% |
+| E | 陰魂不散 | Hellbent | 77.3 | 0.0% |
+| E | 頂尖發明家 | Apex Inventor | 76.4 | 0.0% |
+| E | 彈珠台 | Pinball | 73.8 | 0.0% |
+| E | 幻影武器 | Ethereal Weapon | 63.8 | 0.0% |
+| E | 急遽成長 | Growth Spurt | 56.7 | 0.0% |
+| E | 搔癢怪獸 | Tickle Monster | 49.8 | 0.1% |
+| E | 純粹 - 法師 | Purist - Caster | 48.6 | 0.0% |
 | E | 躲草叢 | Hide on Bush | 42.5 | 0.0% |
-| E | 急遽成長 | Growth Spurt | 0.0 | 0.0% |
-| E | 幻影武器 | Ethereal Weapon | 0.0 | 0.0% |
+| E | 重型打手 | Heavy Hitter | 34.0 | 0.0% |
 | E | 煉獄使者 | Infernal Conduit | 0.0 | 0.0% |
-| E | 普羅能量炮 | Poro Blaster | 0.0 | 0.0% |
-| E | 高能量場域 | Surge Field | 0.0 | 0.0% |
-| E | undefined | Quantum Computing | 0.0 | 0.0% |
-| E | 極度邪惡 | Phenomenal Evil | 0.0 | 0.0% |
-| E | 奪命飛踢 | Dropkick | 0.0 | 0.0% |
-| E | undefined | Devil on Your Shoulder | 0.0 | 0.0% |
+| E | 巨人 | Goliath | 0.0 | 0.0% |
+| E | 二次閃現 | Flash 2 | 0.0 | 0.0% |
+| E | 終城快車 | Final City Transit | 0.0 | 0.0% |
+| E | 鯊魚誘餌 | Shark Bait | 0.0 | 0.0% |
+| E | 鯊魚風暴 | Shark Tempest | 0.0 | 0.0% |
 | E | 豪豬 | Porcupine | 0.0 | 0.0% |
-| E | 救贖 | Salvation | 0.0 | 0.0% |
-| E | 搔癢怪獸 | Tickle Monster | 0.0 | 0.0% |
 
 ## 出裝 & 加點 / Build
 
@@ -176,10 +173,10 @@
 
 **核心組建**:
 1. 蒐集者 → 無盡之刃 → 多明尼克的問候
-2. 蒐集者 → 芮蘭颶風箭 → 無盡之刃
-3. 蒐集者 → 無盡之刃 → 芮蘭颶風箭
+2. 蒐集者 → 無盡之刃 → 芮蘭颶風箭
+3. 蒐集者 → 芮蘭颶風箭 → 無盡之刃
 4. 蒐集者 → 芮蘭颶風箭 → 多明尼克的問候
-5. 雲陶狂箭 → 芮蘭颶風箭 → 無盡之刃
+5. 雲陶狂箭 → 無盡之刃 → 多明尼克的問候
 
 ## 技能說明 / Abilities
 
